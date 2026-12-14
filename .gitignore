@@ -1,0 +1,10 @@
+rom/
+in/
+st/
+shots/
+out/
+build/*.gbc
+build/*.ips
+sameboy-harness/bin/
+sameboy-harness/deps/
+__pycache__/
